@@ -22,7 +22,7 @@ for batch_x, batch_y in zip(np.split(x_train, batch_size), np.split(y_one_hot_tr
     #using batch_x, batch_y
 ```
 <img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/cifar_image_classification_cnn.png">
-
+result
 ```python
 for i in random.sample(range(1, int(len(x_test))), 10):
     plt.imshow(x_test[i])
@@ -34,5 +34,6 @@ for i in random.sample(range(1, int(len(x_test))), 10):
     plt.subplots_adjust(bottom=0.25)
     plt.show()
 ```
-<img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_1.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_2.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_3.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_4.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_5.png" width="20%">
-<img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_6.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_7.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_8.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_9.png" width="20%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_10.png" width="20%">
+<img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_1.png" width="33%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_2.png" width="33%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_3.png" width="33%">
+<img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_4.png" width="33%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_10.png" width="33%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_6.png" width="33%">
+<img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_7.png" width="33%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_8.png" width="33%"><img src="https://github.com/SRF-2018/DeepLearning/blob/master/bgh2982/Images/cifar_9.png" width="33%">
