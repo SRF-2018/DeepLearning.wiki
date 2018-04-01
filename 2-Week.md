@@ -2,7 +2,7 @@
 '모두를 위한 딥러닝' 7~11강 학습  
 ### MNIST ###
 Make MNIST Data
-run after create 0~9 grid image using this
+run after create 0~9 grid image using [this](https://github.com/SRF-2018/DeepLearning/tree/master/public/images/mnist/grid.png)  
 ```python
 from scipy import misc
 import numpy as np
