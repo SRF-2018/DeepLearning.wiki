@@ -3,7 +3,7 @@
 ### MNIST ###
 Making MNIST Data  
 
-First, create 0~9 grid images using [this](https://github.com/SRF-2018/DeepLearning/tree/master/public/images/mnist/grid.png), then run below script.   
+First, create 0~9 grid images using [this](https://github.com/SRF-2018/DeepLearning/tree/master/public/images/mnist/grid.png), then run the script below.   
 ```python
 from scipy import misc
 import numpy as np
