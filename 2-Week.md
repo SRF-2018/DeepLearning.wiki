@@ -21,4 +21,4 @@ total_batch = int(len(x_train) / batch_size)
 for batch_x, batch_y in zip(np.split(x_train, batch_size), np.split(y_one_hot_train, batch_size)):
     #using batch_x, batch_y
 ```
-<img src="https://github.com/SRF-2018/DeepLearning/tree/master/public/images/cifar_image_classification_cnn.png" width="100%">
+<img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/cifar_image_classification_cnn.png">
