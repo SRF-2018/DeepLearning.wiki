@@ -1,5 +1,25 @@
 ## 1주차(2018.03.24) ##
 '모두를 위한 딥러닝' 7~11강 학습  
+### MNIST ###
+Make MNIST Data
+run after create 0~9 grid image using this
+```python
+from scipy import misc
+import numpy as np
+import os
+
+user_id = 0
+for i in range(10):
+    if not os.path.exists(str(i)):
+        os.makedirs(str(i))
+    grid_img = misc.imread(str(i)+".png")
+    count = 0;
+    for x in np.array_split(grid_img, 5, 1):
+        for y in np.array_split(x, 2, 0):
+            arr = np.array(y)
+            misc.imsave(str(i)+'/mnist_'+str(user_id)+str(count)+'.png', y[0:28, 0:28])
+            count+=1;
+```
 ### CNN(Convolutional Neural Network) ###
 
 ### CIFAR-10 Image Classification using CNN ###
