@@ -13,7 +13,7 @@ label_name = ['airplane', 'automobile', 'bird', 'cat', 'deer', 'dog', 'frog', 'h
 y_one_hot_train = tf.squeeze(tf.one_hot(y_train, 10), 1)
 y_one_hot_test = tf.squeeze(tf.one_hot(y_test, 10), 1)
 ```
-batch
+batch  
 ```python
 batch_size = 100
 
@@ -22,7 +22,7 @@ for batch_x, batch_y in zip(np.split(x_train, batch_size), np.split(y_one_hot_tr
     #using batch_x, batch_y
 ```
 <img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/cifar_image_classification_cnn.png">
-results
+results  
 ```python
 for i in random.sample(range(1, int(len(x_test))), 10):
     plt.imshow(x_test[i])
