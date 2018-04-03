@@ -1,15 +1,15 @@
 ## 1주차(2018.03.24) ##
 '모두를 위한 딥러닝' 1~7강 학습  
 ### Machine Learning ###
-#### Field of study that gives computer the ability to learn without being explicity programmed - Arthur Samuel (1959) ####  
+#### Field of study that gives computer the ability to learn without being explicity programmed - Arthur Samuel (1959)  
 <p><img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/traditional_programming.png"></p>
 Traditionally programmers automate tasks by writing programs.   
   
 <p><img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/machine_learning.png">  </p>
 In machine learning, a computer finds a program that fits to data.  
-ㅓ  
+  
 Supervised learning: learning with labeled examples.  
-Unsupervised learning: learning with un-labeled data.
+Unsupervised learning: learning with un-labeled data.  
 ### LinearRegression ###
 Regression : In statistical modeling, regression analysis is a set of statistical processes for estimating the relationships among variables.
 training data
