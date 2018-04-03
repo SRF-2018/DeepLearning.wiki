@@ -2,7 +2,7 @@
 '모두를 위한 딥러닝' 1~7강 학습  
 ### Machine Learning ###
 #### Field of study that gives computer the ability to learn without being explicity programmed - Arthur Samuel (1959) ####  
-<img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/traditional_programming.png">  
+<p><img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/traditional_programming.png"></p>
 Traditionally programmers automate tasks by writing programs.   
   
 <img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/machine_learning.png">  
