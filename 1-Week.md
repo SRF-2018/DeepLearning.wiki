@@ -5,8 +5,9 @@
 <p><img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/traditional_programming.png"></p>
 Traditionally programmers automate tasks by writing programs.   
   
-<img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/machine_learning.png">  
+<p><img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/machine_learning.png">  </p>
 In machine learning, a computer finds a program that fits to data.  
+  
 Supervised learning: learning with labeled examples.
 Unsupervised learning: learning with un-labeled data.
 ### LinearRegression ###
