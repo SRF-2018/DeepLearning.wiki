@@ -1,9 +1,10 @@
 ## 1주차(2018.03.24) ##
 '모두를 위한 딥러닝' 1~7강 학습  
 ### Machine Learning ###
-#### Field of study that gives computer the ability to learn without being explicity programmed - Arthur Samuel (1959) ####
+#### Field of study that gives computer the ability to learn without being explicity programmed - Arthur Samuel (1959) ####  
 <img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/traditional_programming.png">  
 Traditionally programmers automate tasks by writing programs.   
+  
 <img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/machine_learning.png">  
 In machine learning, a computer finds a program that fits to data.  
 Supervised learning: learning with labeled examples.
