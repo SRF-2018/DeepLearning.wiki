@@ -8,7 +8,7 @@ Traditionally programmers automate tasks by writing programs.
 <p><img src="https://github.com/SRF-2018/DeepLearning/blob/master/public/images/machine_learning.png">  </p>
 In machine learning, a computer finds a program that fits to data.  
   
-Supervised learning: learning with labeled examples.
+Supervised learning: learning with labeled examples.  
 Unsupervised learning: learning with un-labeled data.
 ### LinearRegression ###
 Regression : In statistical modeling, regression analysis is a set of statistical processes for estimating the relationships among variables.
